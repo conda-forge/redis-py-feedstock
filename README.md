@@ -5,7 +5,7 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/redis-py-feedst
 
 Home: https://github.com/redis/redis-py/
 
-Package license: [MIT](https://github.com/redis/redis-py/blob/master/LICENSE)
+Package license: MIT
 
 Summary: Python client for Redis key-value store
 
@@ -15,7 +15,6 @@ Documentation: https://pypi.python.org/pypi/redis
 
 The Python interface to the Redis key-value store. Requires a running
 Redis server.
-
 
 Current build status
 ====================
