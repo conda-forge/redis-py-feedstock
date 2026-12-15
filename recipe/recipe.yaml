@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "8.2.0"
+  version: "8.2.1"
 
 package:
   name: redis-py
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://github.com/redis/redis-py/archive/v${{ version }}.tar.gz
-  sha256: 48378ad86603d2cb84001de490177b074741f13518644d5e2fcf238b2be0e0f2
+  sha256: bf183fd72c88e2e00f9e7c8a0a5950c6d3cc21df38dece035fc3b7e6eb24ac94
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
